@@ -30,4 +30,4 @@ Week 6 — updated SRS, user stories, WBS, timeline, backlog (Sprint 2), risks, 
 Week 7 — added stakeholder analysis (Power-Interest Grid), project charter, and team charter.
 Week 9 — wrote the project closure report and a post-mortem on the HealthCare.gov launch; rebuilt the Gantt chart in ProjectLibre (57 tasks, Sep 14 – Oct 30, 2026) with the critical path (`assets/gantt-v3.png`).
 Week 11 — added market research on competitors, a project acquisition section, and a maintenance/scaling contract proposal in the closure report; updated the table of contents.
-- **Final (December 4, 2026)** — compiled all project documents into the final report (`docs/Nguyen_CIS4374_Final_Project_Report.docx`) with title page, header/footer, page numbers, table of contents, list of figures and tables, and captions. No updates in Weeks 8, 10, or 12 due to exams and holidays.
+- **Final (December 4, 2026)** — compiled all project documents into the final report (`docs/Nguyen_CIS4374_Final_Project_Report.pdf`) with title page, header/footer, page numbers, table of contents, list of figures and tables, and captions. No updates in Weeks 8, 10, or 12 due to exams and holidays.
