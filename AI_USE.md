@@ -29,6 +29,4 @@ I used Claude as a support tool while working on this project, mainly to:
 
 ## Note
 
-- AI was used to support my learning and save time on formatting/wording, especially given the language and time constraints I'm working with this semester. I made the final decisions and checked everything, but some ideas came from AI suggestions.
-- Used Claude to help me draft the stakeholder analysis and charters, then I reviewed and edited them myself.
-- Used AI to help find sources about the HealthCare.gov failure and draft the closure report, then I reviewed and edited them myself.
+- AI was used to support my learning and save time on formatting/wording, especially given the language and time constraints I'm working with this semester. I made the final decisions and checked everything.
