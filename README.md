@@ -21,13 +21,13 @@ Each week:
 
 ## Status
 
-Week 1 — initial project overview, requirements, stakeholders, and teams drafted.
-Week 2 — added Work Breakdown Structure and draft project timeline (Gantt chart) for the Parking App.
-Week 3 — created full product backlog (45 items) and planned Sprint 1 in Trello; added `docs/` folder with Sprint 1 board screenshot.
-Week 4 — identified risks in four categories, built a Risk Register, and created a Communication Plan.
-Week 5 — defined roles, built a Resource & Cost Plan with monthly cashflow, and created a RACI matrix.
-Week 6 — updated SRS, user stories, WBS, timeline, backlog (Sprint 2), risks, cost plan, and RACI.
-Week 7 — added stakeholder analysis (Power-Interest Grid), project charter, and team charter.
-Week 9 — wrote the project closure report and a post-mortem on the HealthCare.gov launch; rebuilt the Gantt chart in ProjectLibre (57 tasks, Sep 14 – Oct 30, 2026) with the critical path (`assets/gantt-v3.png`).
-Week 11 — added market research on competitors, a project acquisition section, and a maintenance/scaling contract proposal in the closure report; updated the table of contents.
+- Week 1 — initial project overview, requirements, stakeholders, and teams drafted.
+- Week 2 — added Work Breakdown Structure and draft project timeline (Gantt chart) for the Parking App.
+- Week 3 — created full product backlog (45 items) and planned Sprint 1 in Trello; added `docs/` folder with Sprint 1 board screenshot.
+- Week 4 — identified risks in four categories, built a Risk Register, and created a Communication Plan.
+- Week 5 — defined roles, built a Resource & Cost Plan with monthly cashflow, and created a RACI matrix.
+- Week 6 — updated SRS, user stories, WBS, timeline, backlog (Sprint 2), risks, cost plan, and RACI.
+- Week 7 — added stakeholder analysis (Power-Interest Grid), project charter, and team charter.
+- Week 9 — wrote the project closure report and a post-mortem on the HealthCare.gov launch; rebuilt the Gantt chart in ProjectLibre (57 tasks, Sep 14 – Oct 30, 2026) with the critical path (`assets/gantt-v3.png`).
+- Week 11 — added market research on competitors, a project acquisition section, and a maintenance/scaling contract proposal in the closure report; updated the table of contents.
 - **Final (December 4, 2026)** — compiled all project documents into the final report (`docs/Nguyen_CIS4374_Final_Project_Report.pdf`) with title page, header/footer, page numbers, table of contents, list of figures and tables, and captions. No updates in Weeks 8, 10, or 12 due to exams and holidays.
